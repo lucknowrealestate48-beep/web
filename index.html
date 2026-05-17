@@ -1093,8 +1093,7 @@
             body: JSON.stringify({
               name,
               phone,
-              email,
-              plotSize: city || "Not specified",
+              city: city || "Not specified",
               source: window.location.href,
               submittedAt: new Date().toISOString(),
             }),
